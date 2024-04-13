@@ -1,2 +1,45 @@
 ## Dune 2000 map API.
-The API that gives you full controll over D2K maps.
+API that gives you full controll over Dune 2000 maps. You can create map files, edit every map tile, use special algorithms that automatically place map structures and fill it up, knowing different tileset blocks and their relations with a JSON tileset config file that can be modified for any custom tileset.
+
+### Overlook.
+Library has a simple classes and functions to work with it. Let's say, we want to fill any place with some type of plain. For that, we should open JSON tileset config, open a map we want to make changes, and with Palette class flood fill some places on the map:
+```
+TilesetProperties tileset_properties = load("data/tileset.json");
+MapBinFileIO map_bin_file;
+map_bin_file.open("temp.map");
+Map map = map_bin_file.load();
+Painter painter(&map, &tilesetProperties.palette);
+painter.fill(40, 23, "sand", true);
+painter.fill(0, 0, "rock", true);
+painter.fill(40, 0, "rock", true);
+map_bin_file.save(map);
+map_bin_file.close();
+```
+As you can see, we load tileset.json. This file contains information about materials, blocks and other data. In the code, we used "sand" and "rock" as fill material. So, the library find them in the JSON file:
+```
+...
+"palette": {
+        "rock":{
+            "x": 12,
+            "y": 27,
+            "width": 5,
+            "height": 3,
+            "compatibility": "rock_plain"
+        },
+        "sand":{
+            "x": 8,
+            "y": 2,
+            "width": 5,
+            "height": 2,
+            "compatibility": "sand"
+        },
+        "dunes":{
+            "x": 3,
+            "y": 3,
+            "width": 2,
+            "height": 3,
+            "compatibility": "dunes"
+        }
+    }, ...
+```
+So, it contains special coords of tileset and width, height. It determines, for example, where to locate all "rock" filler tiles:
