@@ -1,1 +1,0 @@
-Tilesets are stored in JSONs
