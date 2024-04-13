@@ -43,3 +43,4 @@ As you can see, we load tileset.json. This file contains information about mater
     }, ...
 ```
 So, it contains special coords of tileset and width, height. It determines, for example, where to locate all "rock" filler tiles:
+![image](https://github.com/he1kor/dune-map-api/assets/91742604/ee29588a-f8cc-4413-b57d-7533843772bd)
