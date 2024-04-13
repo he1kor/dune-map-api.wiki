@@ -47,3 +47,9 @@ So, it contains special coords, width and height for tileset. It determines, for
 ![image](https://github.com/he1kor/dune-map-api/assets/91742604/ee29588a-f8cc-4413-b57d-7533843772bd)
 
 In the code snippet we created a Painter - object that works with Palette (Map of all materials) and with the game Map for high level editing Map's content. Materials of palette are used for random picking one of the same type tiles, such as "rock" material showed above.
+
+Then, we just save the edited map back to the file to see all the changes.
+Before:
+![image](https://github.com/he1kor/dune-map-api/assets/91742604/e2a1e92f-ec9a-4957-a55e-b21797d6d410)
+After:
+![image](https://github.com/he1kor/dune-map-api/assets/91742604/d07d8d45-143c-4867-801b-4a49a08142d2)
