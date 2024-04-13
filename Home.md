@@ -1,5 +1,5 @@
 ## Dune 2000 map API.
-API that gives you full controll over Dune 2000 maps. You can create map files, edit every map tile, use special algorithms that automatically place map structures and fill it up, knowing different tileset blocks and their relations with a JSON tileset config file that can be modified for any custom tileset.
+API that gives you full controll over Dune 2000 maps. You can create map files, edit every map tile, use special algorithms that automatically place map structures and fill it up, knowing different tileset blocks and their relations - JSON tileset config file is used for it, config can be modified for any custom tileset.
 
 ### Overlook.
 Library has a simple classes and functions to work with it. Let's say, we want to fill any place with some type of plain. For that, we should open JSON tileset config, open a map we want to make changes, and with Palette class flood fill some places on the map:
