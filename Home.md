@@ -42,5 +42,8 @@ As you can see, we load tileset.json. This file contains information about mater
         }
     }, ...
 ```
-So, it contains special coords of tileset and width, height. It determines, for example, where to locate all "rock" filler tiles:
+So, it contains special coords, width and height for tileset. It determines, for example, where to locate all "rock" filler tiles:
+
 ![image](https://github.com/he1kor/dune-map-api/assets/91742604/ee29588a-f8cc-4413-b57d-7533843772bd)
+
+In the code snippet we created a Painter - object that works with Palette (Map of all materials) and with the game Map for high level editing Map's content. Materials of palette are used for random picking one of the same type tiles, such as "rock" material showed above.
