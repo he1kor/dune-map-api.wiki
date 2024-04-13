@@ -51,7 +51,11 @@ In the code snippet we created a Painter - object that works with Palette (Map o
 Then, we just save the edited map back to the file to see all the changes.
 
 Before:
+
 <img src="https://github.com/he1kor/dune-map-api/assets/91742604/e2a1e92f-ec9a-4957-a55e-b21797d6d410" width="300">
 
 After:
+
 <img src="https://github.com/he1kor/dune-map-api/assets/91742604/d07d8d45-143c-4867-801b-4a49a08142d2" width="300">
+
+To see all the possibilities of the library, look for other pages in the sidebar.
